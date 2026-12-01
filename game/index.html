@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="STOMATA: Keeper of the Last Leaf — a macro survival game inside a giant leaf. Open the pore for sugar and lose water, or shut it and starve the light.">
+<title>STOMATA: Keeper of the Last Leaf</title>
+<style>
+  /* Hallmark stamp: stomata — one leaf, one pore, one question; emerald macro world, giant water number. */
+  :root {
+    --leaf-deep: #062e1b;
+    --ink: #eaffea;
+  }
+  html, body { margin: 0; height: 100%; overflow: clip; background: var(--leaf-deep); }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="STOMATA: Keeper of the Last Leaf. Walk the surface of a giant leaf, open and close its great pore to trade water for sugar, gather dew and light dust, build a wax seal, a shade net and a root tap, and swat the aphids that come at night."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
